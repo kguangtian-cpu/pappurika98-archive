@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>パップリカ98円 配信アーカイブ</title>
+<meta name="description" content="パップリカ98円のYouTube配信・動画・ショートを、キーワードやゲーム、年月から探せる非公式のアーカイブです。">
+<meta property="og:title" content="パップリカ98円 配信アーカイブ（非公式）">
+<meta property="og:description" content="パップリカ98円のYouTube配信・動画・ショートを、キーワードやゲーム、年月から探せる非公式のアーカイブです。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f5a40">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="98円アーカイブ">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff3f0,#14211b);--card:light-dark(#fff,#1d2e26);--ink:light-dark(#2a1216,#fbeeea);--soft:light-dark(#72545a,#bfaeaa);--line:light-dark(#efd3ce,#34483f);
+--green:light-dark(#0f5a40,#0b3b2b);--red:#c2203a;--redtext:light-dark(#b0172f,#ff8d99);--gold:#f6c945}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 "M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Yu Gothic UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Dela Gothic One","M PLUS Rounded 1c","Yu Gothic UI",sans-serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:clamp(26px,3.6vw,40px)}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+button,select,input{font:inherit;font-size:16px;color:inherit;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:6px 14px}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+header{background:var(--green);color:#fff;position:relative;overflow:hidden;padding-top:0!important}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;position:relative;padding-block:10px 0}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:800}
+nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1fr) clamp(130px,30vw,350px);align-items:center;position:relative}
+h1{font-size:clamp(31px,5.6vw,52px)}
+h1 span{display:block;white-space:nowrap}
+.top p{margin:14px 0 20px;max-width:34em}
+.pep{display:block;width:118%;margin:-20px 0 -70px -4%}
+.tag{position:relative;background:#fff;color:#2a1216;border-radius:20px;padding:clamp(16px,2.6vw,30px) clamp(16px,3vw,36px) 16px;box-shadow:0 10px 0 #0003}
+.tag dl{display:flex;flex-wrap:wrap;gap:6px clamp(18px,4vw,48px);margin:0 0 14px}
+.tag dl div{display:flex;align-items:baseline;gap:6px}
+.tag dt{order:2;font-size:14px;font-weight:800}.tag dd{margin:0;font:400 clamp(25px,4vw,42px)/1.1 "Dela Gothic One",sans-serif;color:#b0172f}
+#code{display:block;width:100%;height:clamp(110px,15vw,180px);cursor:pointer;touch-action:pan-y}
+.yrs{position:relative;height:24px;font-size:14px;font-weight:800}.yrs span{position:absolute;top:2px}
+#read{font-size:14px;min-height:23px;color:#72545a}
+
+.tools{display:grid;gap:12px;margin-top:20px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+#q{flex:1 1 260px}.row select{flex:1 1 130px;max-width:100%}
+.chips button{border-radius:99px;font-weight:800}
+.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+#gacha{background:var(--gold);border-color:var(--gold);color:#2a1216;font-weight:800}
+.sum{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:20px 0 8px}
+.sum b{font:400 24px "Dela Gothic One",sans-serif}
+#clear{border:0;background:none;color:var(--redtext);font-weight:800;text-decoration:underline;padding:0 4px}
+#pick:not(:empty){background:var(--gold);color:#2a1216;border-radius:18px;padding:16px 20px;margin:8px 0 14px;--soft:#5b4210;--redtext:#8d0f25;--line:#0000}
+#list,#pick{list-style:none}
+#list{margin:0;padding:0;border-top:2px solid var(--line)}
+.v{display:grid;grid-template-columns:104px minmax(0,1fr) 150px;gap:4px 20px;padding:14px 0;border-bottom:2px solid var(--line);align-items:center}
+.thumbs .v{grid-template-columns:168px minmax(0,1fr) 150px}
+.v img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:4px;background:var(--line)}
+.v time{font-size:14px;color:var(--soft);font-weight:800;line-height:1.4;display:block}
+.v a{font-weight:800;text-decoration:none;overflow-wrap:anywhere;line-height:1.5}
+.v a:hover{text-decoration:underline;color:var(--redtext)}
+.m{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:14px;color:var(--soft);align-items:center}
+.m button{border:0;background:none;padding:0;min-height:32px;font-size:14px;font-weight:800;color:var(--redtext);text-align:left}
+.m button:hover{text-decoration:underline}
+.mem{background:var(--green);color:#fff;border-radius:6px;padding:0 8px;font-weight:800}
+.n{text-align:right;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}.n b{display:block;font-size:18px;font-weight:800;color:var(--ink);line-height:1.4}
+#more{display:block;margin:22px auto 0;padding-inline:36px;background:var(--red);border-color:var(--red);color:#fff;font-weight:800}
+.none{padding:36px 0}
+
+#games{background:var(--red);color:#fff}
+.lead{margin:10px 0 24px;max-width:42em}
+#gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:4px 40px}
+#gl button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;border:0;border-radius:8px;background:none;text-align:left;padding:8px;font-weight:800;line-height:1.4}
+#gl button:hover{background:#0002}
+#gl i{grid-column:1/-1;height:10px;border-radius:5px;background:var(--gold)}
+#gl span+span{font-size:14px;font-variant-numeric:tabular-nums;align-self:end}
+#allg{margin-top:20px;background:#fff;border-color:#fff;color:#8d0f25;font-weight:800}
+
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px clamp(28px,5vw,72px);align-items:start}
+.heat{display:grid;grid-template-columns:28px repeat(24,minmax(0,1fr));gap:3px;font-size:13px;margin-top:22px}
+.heat i{height:clamp(22px,3.4vw,36px);border-radius:4px;background:color-mix(in oklab,var(--red) var(--p),var(--card))}
+.heat b{align-self:center}.heat span{white-space:nowrap}
+.yr{margin-top:22px;display:grid;gap:14px}
+.yr div{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:baseline}
+.yr b{font:400 22px "Dela Gothic One",sans-serif}.yr span{text-align:right;font-size:14px}
+.yr i{grid-column:1/-1;height:16px;border-radius:8px;background:var(--green)}
+:root[data-theme=dark] .yr i{background:#3f9a76}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .yr i{background:#3f9a76}}
+footer{background:var(--green);color:#fff;font-size:14px}footer .in{display:grid;gap:10px}footer a{display:inline-flex;min-height:44px;align-items:center;font-weight:800;font-size:16px}
+@media(max-width:600px){h1{font-size:clamp(25px,8vw,40px)}.top{grid-template-columns:minmax(0,1fr) 27vw}.pep{margin-bottom:-20px}nav{gap:0 16px;font-size:15px}}
+@media(max-width:760px){
+.two{grid-template-columns:minmax(0,1fr)}
+.v,.thumbs .v{grid-template-columns:minmax(0,1fr)}
+.thumbs .v{grid-template-columns:120px minmax(0,1fr)}.thumbs .n{grid-column:2}
+.v time br{display:none}.n{text-align:left;display:flex;gap:14px}.n b{display:inline;font-size:16px}
+.heat{gap:2px;grid-template-columns:20px repeat(24,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="in">
+<nav aria-label="ページ内"><a href="#archive">さがす</a><a href="#games">ゲーム別</a><a href="#rhythm">配信リズム</a><a href="https://www.youtube.com/@pappurika98yen" target="_blank" rel="noopener">YouTube</a></nav>
+<div class="top">
+<div><h1><span>パップリカ98円</span><span>配信アーカイブ</span></h1>
+<p>2022年10月からの配信、動画、ショートをまとめて検索。見逃した回も、あのゲームの第1話も、ここから。</p></div>
+<svg class="pep" viewBox="0 0 360 330" role="img" aria-label="赤いパプリカのイラスト">
+<defs><linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4485a"/><stop offset="1" stop-color="#b3152f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fd06a"/><stop offset="1" stop-color="#3c9150"/></linearGradient>
+<clipPath id="c"><path id="body" d="M180 92C140 62 62 66 46 138C32 204 62 290 112 304C140 312 156 300 180 302C204 300 220 312 248 304C298 290 328 204 314 138C298 66 220 62 180 92Z"/></clipPath></defs>
+<use href="#body" fill="url(#r)"/>
+<g clip-path="url(#c)"><path d="M262 60C300 150 290 250 226 320H350V60Z" fill="#8d0f25" opacity=".55"/><path d="M180 92C132 130 126 240 152 310" fill="none" stroke="#8d0f25" stroke-width="7" opacity=".6"/><path d="M180 92C230 130 238 240 210 310" fill="none" stroke="#8d0f25" stroke-width="7" opacity=".6"/><path d="M82 128C68 160 70 200 84 232" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" opacity=".75"/><circle cx="96" cy="258" r="8" fill="#fff" opacity=".75"/><path d="M166 130C154 160 152 190 155 214" fill="none" stroke="#ff9aa4" stroke-width="9" stroke-linecap="round" opacity=".8"/></g>
+<path d="M104 92C120 66 150 62 166 66C166 44 158 30 142 20L168 6C190 22 198 42 196 66C216 62 242 68 256 92C234 88 222 96 212 110C200 96 190 96 180 112C170 96 158 96 148 110C138 96 124 88 104 92Z" fill="url(#g)"/><path d="M168 6C190 22 198 42 196 66L184 68C186 44 178 26 158 12Z" fill="#2b7040" opacity=".6"/>
+</svg>
+</div>
+<div class="tag">
+<dl><div><dt>本</dt><dd id="s1">…</dd></div><div><dt>時間</dt><dd id="s2">…</dd></div><div><dt>万回再生</dt><dd id="s3">…</dd></div></dl>
+<svg id="code" viewBox="0 0 220 100" preserveAspectRatio="none" role="img" aria-label="週ごとの配信時間を線の太さで表したバーコード"></svg>
+<div class="yrs" id="yrs"></div>
+<p id="read">線1本が1週間。太いほど長く配信。押すとその月を表示します。</p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="band" id="archive"><div class="in">
+<h2>アーカイブをさがす</h2>
+<div class="tools">
+<div class="row"><input id="q" type="search" placeholder="タイトル、ゲーム名で検索" aria-label="キーワード検索"><button id="gacha">おまかせで1本</button></div>
+<div class="row chips" id="kinds"></div>
+<div class="row"><select id="game" aria-label="ゲーム・テーマ"></select><select id="cat" aria-label="分類"></select><select id="year" aria-label="年"></select><select id="month" aria-label="月"></select><select id="open" aria-label="公開範囲"><option value="">公開範囲</option><option value="0">公開のみ</option><option value="1">メンバー限定のみ</option></select><select id="sort" aria-label="並び順"><option value="new">新しい順</option><option value="old">古い順</option><option value="views">再生回数順</option><option value="long">長い順</option></select></div>
+</div>
+<div class="sum" aria-live="polite"><span id="count">読み込み中…</span><button id="clear" hidden>条件をすべて解除</button></div>
+<div id="pick"></div>
+<ul id="list"></ul>
+<button id="more" hidden>もっと見る</button>
+</div></section>
+
+<section class="band" id="games"><div class="in">
+<h2>いちばん遊んだのは<br><span id="g1">…</span></h2>
+<p class="lead">ゲーム・テーマ別の本数と合計時間。押すと、そのゲームの一覧に移ります。</p>
+<div id="gl"></div><button id="allg">すべてのゲームを見る</button>
+</div></section>
+
+<section class="band" id="rhythm"><div class="in two">
+<div><h2 id="ht">配信が始まる時間</h2><p class="lead" style="margin-bottom:0">曜日と開始時刻ごとの配信本数。色が濃いほど多く、18:45開始は19時に数えます。</p><div class="heat" id="heat"></div></div>
+<div><h2>年ごとの合計時間</h2><div class="yr" id="yr"></div></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+<a href="https://www.youtube.com/@pappurika98yen" target="_blank" rel="noopener">パップリカ98円のYouTubeチャンネルを開く</a>
+<p>YouTubeの情報をもとに作成した非公式のアーカイブです。再生回数は<span id="upd">最終更新</span>時点の値で、削除済み・非公開の動画は含みません。</p>
+<p>分類とゲーム名は再生リストやタイトルから付けたもので、公式の分類ではありません。メンバー限定の動画には再生回数がなく、視聴にはメンバー登録が必要です。</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),num=n=>n.toLocaleString('ja-JP');
+const hrs=s=>num(Math.round(s/3600)),len=s=>{const h=s/3600|0,m=(s%3600)/60|0,x=s%60;return h?`${h}時間${m}分`:m?`${m}分${x}秒`:`${x}秒`};
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+const WD=['日','月','火','水','木','金','土'],DAY=864e5,F=['q','game','cat','year','month','open','sort'];
+let V=[],kind='',shown=40,hits=[],allGames=false,thumbs=false;
+const opt=(a,all)=>`<option value="">${all}</option>`+a.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join('');
+const group=(a,k)=>{const m=new Map;for(const v of a){const g=m.get(v[k])||{n:0,s:0};g.n++;g.s+=v.sec;m.set(v[k],g)}return[...m].filter(e=>e[0]).sort((a,b)=>b[1].n-a[1].n)};
+
+const item=(v,tag='li')=>`<${tag} class="v"><div>${thumbs?`<img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg">`:''}<time>${esc(v.day)}（${WD[v.wd]}）<br> ${esc(v.time)}</time></div>
+<div><a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a><div class="m"><span>${esc(v.kind)}</span>${v.game?`<button data-g="${esc(v.game)}">${esc(v.game)}</button>`:`<span>${esc(v.cat)}</span>`}${v.mem?'<span class="mem">メンバー限定</span>':''}</div></div>
+<div class="n"><b>${len(v.sec)}</b>${v.views==null?'':num(v.views)+'回再生'}</div></${tag}>`;
+
+function run(keep){
+  if(!keep)shown=40;
+  const w=norm($('q').value).split(/\s+/).filter(Boolean),g=$('game').value,c=$('cat').value,y=$('year').value,m=$('month').value,o=$('open').value,s=$('sort').value;
+  hits=V.filter(v=>(!kind||v.kind===kind)&&(!g||v.game===g)&&(!c||v.cat===c)&&(!y||v.y===y)&&(!m||v.m===m)&&(!o||v.mem===+o)&&w.every(x=>v.key.includes(x)));
+  if(s==='old')hits.reverse();
+  if(s==='views')hits.sort((a,b)=>(b.views??-1)-(a.views??-1));
+  if(s==='long')hits.sort((a,b)=>b.sec-a.sec);
+  $('count').innerHTML=`<b>${num(hits.length)}</b> 本、合計 ${(s=>s<36e3?len(s):hrs(s)+"時間")(hits.reduce((a,v)=>a+v.sec,0))}`;
+  $('clear').hidden=!(w.length||g||c||y||m||o||kind);
+  $('list').innerHTML=hits.slice(0,shown).map(v=>item(v)).join('')||'<li class="none">条件に合う動画がありません。キーワードを短くするか、条件を解除してください。</li>';
+  $('more').hidden=hits.length<=shown;
+  $('kinds').innerHTML=[['','すべて'],['配信','配信'],['動画','動画'],['ショート','ショート']].map(([k,t])=>`<button data-k="${k}" aria-pressed="${k===kind}">${t}</button>`).join('');
+  for(const r of $('code').children)r.setAttribute('fill',(y||m)&&(!y||r.dataset.y===y)&&(!m||r.dataset.m===m)?'#c2203a':'#1c1012');
+}
+function clear(){for(const i of F)if(i!=='sort')$(i).value='';kind='';$('pick').innerHTML=''}
+function go(set){clear();set();run();$('archive').scrollIntoView()}
+function games(){
+  const a=group(V,'game'),max=a[0][1].n;
+  $('g1').textContent=a[0][0];
+  $('gl').innerHTML=a.slice(0,allGames?a.length:20).map(([n,g])=>`<button data-g="${esc(n)}"><span>${esc(n)}</span><span>${num(g.n)}本、${hrs(g.s)}時間</span><i style="width:${g.n/max*100}%"></i></button>`).join('');
+  $('allg').textContent=allGames?'上位20だけにする':`すべてのゲームを見る（${a.length}）`;
+}
+function start(data,st,meta){
+  const u=String(meta?.updated||'').match(/^(\d+)\/(\d+)\/(\d+) (\d+:\d+)$/);
+  if(u)$('upd').textContent=`${+u[1]}年${+u[2]}月${+u[3]}日 ${u[4]}（日本時間）`;
+  V=data.map(([d,kind,cat,game,title,sec,views,mem,id])=>{const[day,time]=d.split(' '),[y,m,dd]=day.split('/'),t=Date.UTC(y,m-1,dd);return{day,time,y,m,t,wd:new Date(t).getUTCDay(),kind,cat,game,title,sec,views,mem,id,key:norm(title+' '+game+' '+cat)}});
+  const live=V.filter(v=>v.kind==='配信'),sum=k=>V.reduce((a,v)=>a+(v[k]||0),0);
+  $('s1').textContent=num(V.length);$('s2').textContent=hrs(sum('sec'));$('s3').textContent=num(Math.round(sum('views')/1e4));
+  // バーコード：週の始まりは月曜
+  const first=V[V.length-1],t0=first.t-((first.wd+6)%7)*DAY,wk=[];
+  for(const v of V){const i=(v.t-t0)/DAY/7|0;wk[i]=(wk[i]||0)+v.sec}
+  const n=wk.length,max=Math.max(...wk.filter(Boolean));
+  $('code').setAttribute('viewBox',`0 0 ${n} 100`);
+  $('code').innerHTML=Array.from(wk,(s,i)=>{const d=new Date(t0+(i*7+3)*DAY);return s?`<rect x="${i}" width="${(.1+.82*s/max).toFixed(2)}" height="100" data-y="${d.getUTCFullYear()}" data-m="${String(d.getUTCMonth()+1).padStart(2,'0')}"/>`:''}).join('');
+  const years=[...new Set(V.map(v=>v.y))];
+  $('yrs').innerHTML=years.filter(y=>+y>+first.y).map(y=>`<span style="left:${(Date.UTC(y,0,1)-t0)/DAY/7/n*100}%">${y}</span>`).join('');
+  const at=e=>{const b=$('code').getBoundingClientRect(),d=new Date(t0+(Math.floor(Math.min(.9999,Math.max(0,(e.clientX-b.left)/b.width))*n)*7+3)*DAY);return[String(d.getUTCFullYear()),String(d.getUTCMonth()+1).padStart(2,'0')]};
+  const base=$('read').textContent;
+  $('code').onpointermove=e=>{const[y,m]=at(e),a=V.filter(v=>v.y===y&&v.m===m);$('read').textContent=`${y}年${+m}月：${a.length}本、${hrs(a.reduce((s,v)=>s+v.sec,0))}時間`};
+  $('code').onpointerleave=()=>$('read').textContent=base;
+  $('code').onclick=e=>{const[y,m]=at(e);go(()=>{$('year').value=y;$('month').value=m})};
+
+  $('game').innerHTML=opt(group(V,'game').map(([g,x])=>[g,`${g}（${x.n}）`]),'ゲームすべて');
+  $('cat').innerHTML=opt(group(V,'cat').map(([g,x])=>[g,`${g}（${x.n}）`]),'分類すべて');
+  $('year').innerHTML=opt(years.map(y=>[y,y+'年']),'年すべて');
+  $('month').innerHTML=opt(Array.from({length:12},(_,i)=>[String(i+1).padStart(2,'0'),i+1+'月']),'月すべて');
+  games();
+
+  const H=Array.from({length:7},()=>Array(24).fill(0)),hh=Array(24).fill(0);
+  for(const v of live){const[h,m]=v.time.split(':').map(Number),r=Math.floor((h*60+m+30)/60),x=r%24;H[(v.wd+(r>23))%7][x]++;hh[x]++}
+  const hm=Math.max(...H.flat()),pk=hh.indexOf(Math.max(...hh));
+  $('ht').textContent=`配信は${pk}時ごろに始まることが多い`;
+  $('heat').innerHTML=[1,2,3,4,5,6,0].map(d=>`<b>${WD[d]}</b>`+H[d].map((c,h)=>`<i style="--p:${Math.round(Math.sqrt(c/hm)*100)}%" title="${WD[d]}曜 ${h}時：${c}本"></i>`).join('')).join('')+'<b></b>'+hh.map((_,h)=>`<span>${h%6?'':h+'時'}</span>`).join('');
+  const Y=years.map(y=>{const a=V.filter(v=>v.y===y);return[y,a.length,a.reduce((s,v)=>s+v.sec,0)]}),ym=Math.max(...Y.map(y=>y[2]));
+  $('yr').innerHTML=Y.map(([y,c,s])=>`<div><b>${y}</b><span>${hrs(s)}時間、${c}本${y===first.y?'（10月から）':''}</span><i style="width:${Math.max(.6,s/ym*100)}%"></i></div>`).join('');
+
+  if(st&&st.f){F.forEach((i,k)=>$(i).value=st.f[k]);kind=st.kind;shown=st.shown}
+  run(true);
+  // サムネイルは外部画像を読める場所に置いたときだけ表示
+  const p=new Image;p.onload=()=>{thumbs=true;document.body.classList.add('thumbs');run(true)};p.src=`https://i.ytimg.com/vi/${V[0].id}/mqdefault.jpg`;
+}
+$('q').oninput=()=>run();
+for(const i of F.slice(1))$(i).onchange=()=>run();
+$('kinds').onclick=e=>{const b=e.target.closest('button');if(b){kind=b.dataset.k;run();document.querySelector(`[data-k="${kind}"]`).focus()}};
+$('clear').onclick=()=>{clear();run()};
+$('more').onclick=()=>{shown+=40;run(true)};
+$('allg').onclick=()=>{allGames=!allGames;games()};
+$('gacha').onclick=()=>{if(hits.length)$('pick').innerHTML=item(hits[Math.random()*hits.length|0],'div')};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(b)go(()=>$('game').value=b.dataset.g)});
+const hot=window.claude?.hot;
+hot?.snapshot(()=>({f:F.map(i=>$(i).value),kind,shown}));
+const get=f=>fetch(f).then(r=>{if(!r.ok)throw r.status;return r.json()});
+const boot=st=>Promise.all([get('videos.json'),get('meta.json').catch(()=>null)]).then(([d,m])=>start(d,st,m)).catch(e=>{console.error(e);$('count').textContent='一覧を読み込めませんでした。ページを再読み込みしてください。'});
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+name: サイトを更新して公開
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 21 * * *" # 毎朝6:17（日本時間）。シートの更新は5:40ごろ
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  SHEET_ID: 1DPVSuBI1xlHLXDKtnS8AxsImnDQbbAZdbhQgja0WowU
+  LIST_GID: "69625351"
+  HISTORY_GID: "626181874"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      # ここで失敗すると公開に進まず、サイトは前回のまま残る
+      - name: シートを読んで検査する
+        run: python3 scripts/build_data.py site
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  # 60日間動きのないリポジトリでは定期実行が止まるため、月に1度だけ記録を残す
+  keepalive:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          TZ=Asia/Tokyo date +%Y-%m > .last-active-month
+          git add .last-active-month
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "稼働記録を更新"
+          git push
