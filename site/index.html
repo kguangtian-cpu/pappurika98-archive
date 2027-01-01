@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <title>パップリカ98円 配信アーカイブ</title>
+<script>
+// いつもページの先頭から開く：前回の位置を復元せず、URLに残った #archive などを消す
+{const strip=()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search)};
+history.scrollRestoration='manual';strip();addEventListener('hashchange',strip)}
+</script>
 <meta name="description" content="パップリカ98円のYouTube配信・動画・ショートを、キーワードやゲーム、年月から探せる非公式のアーカイブです。">
 <meta property="og:title" content="パップリカ98円 配信アーカイブ（非公式）">
 <meta property="og:description" content="パップリカ98円のYouTube配信・動画・ショートを、キーワードやゲーム、年月から探せる非公式のアーカイブです。">
