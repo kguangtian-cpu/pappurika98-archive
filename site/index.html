@@ -43,6 +43,7 @@ nav a:hover{text-decoration:underline}
 h1{font-size:clamp(31px,5.6vw,52px)}
 h1 span{display:block;white-space:nowrap}
 .top p{margin:14px 0 20px;max-width:34em}
+.top .note{margin:-8px 0 20px;font-size:14px;font-weight:800}.note span{white-space:nowrap}
 .pep{display:block;width:118%;margin:-20px 0 -70px -4%}
 .tag{position:relative;background:#fff;color:#2a1216;border-radius:20px;padding:clamp(16px,2.6vw,30px) clamp(16px,3vw,36px) 16px;box-shadow:0 10px 0 #0003}
 .tag dl{display:flex;flex-wrap:wrap;gap:6px clamp(18px,4vw,48px);margin:0 0 14px}
@@ -113,7 +114,8 @@ footer{background:var(--green);color:#fff;font-size:14px}footer .in{display:grid
 <nav aria-label="ページ内"><a href="#archive">さがす</a><a href="#games">ゲーム別</a><a href="#rhythm">配信リズム</a><a href="https://www.youtube.com/@pappurika98yen" target="_blank" rel="noopener">YouTube</a></nav>
 <div class="top">
 <div><h1><span>パップリカ98円</span><span>配信アーカイブ</span></h1>
-<p>2022年10月からの配信、動画、ショートをまとめて検索。見逃した回も、あのゲームの第1話も、ここから。</p></div>
+<p>2022年10月からの配信、動画、ショートをまとめて検索。見逃した回も、あのゲームの第1話も、ここから。</p>
+<p class="note">YouTubeの情報をもとに作成した<span>非公式のアーカイブ</span>です。</p></div>
 <svg class="pep" viewBox="0 0 360 330" role="img" aria-label="赤いパプリカのイラスト">
 <defs><linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4485a"/><stop offset="1" stop-color="#b3152f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fd06a"/><stop offset="1" stop-color="#3c9150"/></linearGradient>
 <clipPath id="c"><path id="body" d="M180 92C140 62 62 66 46 138C32 204 62 290 112 304C140 312 156 300 180 302C204 300 220 312 248 304C298 290 328 204 314 138C298 66 220 62 180 92Z"/></clipPath></defs>
@@ -159,7 +161,7 @@ footer{background:var(--green);color:#fff;font-size:14px}footer .in{display:grid
 
 <footer class="band"><div class="in">
 <a href="https://www.youtube.com/@pappurika98yen" target="_blank" rel="noopener">パップリカ98円のYouTubeチャンネルを開く</a>
-<p>YouTubeの情報をもとに作成した非公式のアーカイブです。再生回数は<span id="upd">最終更新</span>時点の値で、削除済み・非公開の動画は含みません。</p>
+<p>再生回数は<span id="upd">最終更新</span>時点の値で、削除済み・非公開の動画は含みません。</p>
 <p>分類とゲーム名は再生リストやタイトルから付けたもので、公式の分類ではありません。メンバー限定の動画には再生回数がなく、視聴にはメンバー登録が必要です。</p>
 </div></footer>
 
