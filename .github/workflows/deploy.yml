@@ -4,7 +4,10 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 21 * * *" # 毎朝6:17（日本時間）。シートの更新は5:40ごろ
+    # シートの更新は5:40ごろ。GitHub側で実行が抜けても次の回で追いつけるよう3回動かす
+    - cron: "17 21 * * *" # 6:17（日本時間）
+    - cron: "47 22 * * *" # 7:47（日本時間）
+    - cron: "23 0 * * *" # 9:23（日本時間）
   workflow_dispatch:
 
 permissions:
